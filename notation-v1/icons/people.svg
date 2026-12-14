@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>EDGY people</title>
+  <circle cx="40" cy="40" r="36" fill="#F5F5F5" stroke="#424242" stroke-width="2.5"/>
+  <g transform="translate(19.20,19.20) scale(0.65)" stroke="#424242" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" color="#424242">
+    <circle cx="32" cy="22" r="9"/>
+  <path d="M14 54 C14 42 22 36 32 36 C42 36 50 42 50 54"/>
+  </g>
+</svg>

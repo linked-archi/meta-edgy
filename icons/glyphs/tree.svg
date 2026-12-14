@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Tree">
+  <title>Tree</title>
+  <desc>EDGY relationship notation: Tree</desc>
+  <defs>
+    <marker id="arrow-open" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1 L11 5 L1 9" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="diamond-filled" markerWidth="12" markerHeight="10" refX="1" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 5 L6 1 L11 5 L6 9 Z" fill="#000000" stroke="#000000" stroke-width="1" />
+    </marker>
+  </defs>
+  <line x1="10" y1="32" x2="54" y2="32" stroke="#000000" stroke-width="3" stroke-linecap="round" marker-start="url(#diamond-filled)" />
+</svg>

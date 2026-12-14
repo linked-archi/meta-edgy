@@ -1,0 +1,58 @@
+{
+  "id": "meta-edgy",
+  "requires": [
+    "meta-core"
+  ],
+  "assets": [
+    {
+      "file": "edgy-deliverable-templates.ttl",
+      "namespace": "https://meta.linked.archi/edgy/deliverable-templates#"
+    },
+    {
+      "file": "edgy-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/edgy/metamodel#"
+    },
+    {
+      "file": "edgy-notation.ttl",
+      "namespace": "https://meta.linked.archi/edgy/notation#"
+    },
+    {
+      "file": "edgy-onto.ttl",
+      "namespace": "https://meta.linked.archi/edgy/onto#"
+    },
+    {
+      "file": "edgy-presentation-contexts.ttl",
+      "namespace": "https://meta.linked.archi/edgy/presentation-contexts#"
+    },
+    {
+      "file": "edgy-reference-data.ttl",
+      "namespace": "https://meta.linked.archi/edgy/reference-data#"
+    },
+    {
+      "file": "edgy-shapes.ttl",
+      "namespace": "https://meta.linked.archi/edgy/shapes#"
+    },
+    {
+      "file": "edgy-tax.ttl",
+      "namespace": "https://meta.linked.archi/edgy/tax#"
+    },
+    {
+      "file": "edgy-viewpoints.ttl",
+      "namespace": "https://meta.linked.archi/edgy/viewpoints#"
+    },
+    {
+      "file": "notation-v1/edgy-notation-v1.ttl",
+      "namespace": "https://meta.linked.archi/edgy/notation-v1#"
+    }
+  ],
+  "staticAssets": [
+    {
+      "directory": "icons",
+      "mount": "/edgy/icons/"
+    },
+    {
+      "directory": "notation-v1/icons",
+      "mount": "/edgy/notation-v1/icons/"
+    }
+  ]
+}

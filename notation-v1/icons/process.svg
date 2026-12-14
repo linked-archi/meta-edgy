@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>EDGY process</title>
+  <circle cx="40" cy="40" r="36" fill="#BBDEFB" stroke="#2196F3" stroke-width="2.5"/>
+  <g transform="translate(19.20,19.20) scale(0.65)" stroke="#2196F3" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" color="#2196F3">
+    <rect x="6" y="24" width="14" height="16" rx="2"/>
+  <rect x="25" y="24" width="14" height="16" rx="2"/>
+  <rect x="44" y="24" width="14" height="16" rx="2"/>
+  <line x1="20" y1="32" x2="25" y2="32"/>
+  <line x1="39" y1="32" x2="44" y2="32"/>
+  </g>
+</svg>

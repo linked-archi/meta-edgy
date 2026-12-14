@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Product intersection glyph">
+  <title>Product intersection glyph</title>
+  <desc>EDGY product intersection glyph</desc>
+  <path d="M32 7 L52 18 L52 42 L32 55 L12 42 L12 18 Z" fill="#BC00F5" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" />
+  <path d="M12 18 L32 30 L52 18 M32 30 L32 55" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" />
+</svg>

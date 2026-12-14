@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>EDGY brand</title>
+  <circle cx="40" cy="40" r="36" fill="#FFE0B2" stroke="#FF9800" stroke-width="2.5"/>
+  <g transform="translate(19.20,19.20) scale(0.65)" stroke="#FF9800" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" color="#FF9800">
+    <line x1="14" y1="8" x2="14" y2="58"/>
+  <path d="M14 12 L52 12 L44 24 L52 36 L14 36 Z"/>
+  </g>
+</svg>

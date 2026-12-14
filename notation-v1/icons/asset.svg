@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>EDGY asset</title>
+  <circle cx="40" cy="40" r="36" fill="#BBDEFB" stroke="#2196F3" stroke-width="2.5"/>
+  <g transform="translate(19.20,19.20) scale(0.65)" stroke="#2196F3" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" color="#2196F3">
+    <rect x="10" y="32" width="20" height="20" rx="1"/>
+  <rect x="34" y="32" width="20" height="20" rx="1"/>
+  <rect x="22" y="12" width="20" height="20" rx="1"/>
+  </g>
+</svg>

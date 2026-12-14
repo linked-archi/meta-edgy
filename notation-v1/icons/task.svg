@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>EDGY task</title>
+  <circle cx="40" cy="40" r="36" fill="#FFCDD2" stroke="#F44336" stroke-width="2.5"/>
+  <g transform="translate(19.20,19.20) scale(0.65)" stroke="#F44336" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" color="#F44336">
+    <rect x="10" y="10" width="44" height="44" rx="6"/>
+  <polyline points="20,32 28,42 46,22"/>
+  </g>
+</svg>
