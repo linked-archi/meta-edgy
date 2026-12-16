@@ -29,7 +29,7 @@
 Defines document templates for enterprise design outputs — capability maps,
 journey maps, service blueprints, enterprise overviews, and identity documents.'''@en ;
     dcterms:created               "2025-06-27"^^xsd:date ;
-    dcterms:modified              "2026-04-17"^^xsd:date ;
+    dcterms:modified              "2026-12-16"^^xsd:date ;
     dcterms:publisher             "Linked.Archi"@en, <https://linked.archi> ;
     bibo:status                   "draft" ;
     owl:versionIRI                <https://meta.linked.archi/edgy/deliverable-templates/23#> ;
@@ -53,6 +53,7 @@ journey maps, service blueprints, enterprise overviews, and identity documents.'
 products, organisation, brand, and key customer tasks.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:FullEnterpriseMap ;
+    arch:templateHasSection :EnterpriseDesignOverview-S1 ;
 .
 
 :CapabilityMapDocument
@@ -63,6 +64,7 @@ level and group, with their processes, assets, and organisation ownership. Inclu
 capability maturity assessment and heat map data.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:CapabilityMap ;
+    arch:templateHasSection :CapabilityMapDocument-S1 ;
 .
 
 :CustomerJourneyDocument
@@ -73,6 +75,7 @@ and products experienced by a customer segment. Includes journey steps, emotions
 pain points, and opportunities.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:JourneyMap ;
+    arch:templateHasSection :CustomerJourneyDocument-S1 ;
 .
 
 :ServiceBlueprintDocument
@@ -83,6 +86,7 @@ organisational processes, capabilities, and assets (backstage). Shows the full
 stack from customer actions to supporting systems.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:ExperienceMap ;
+    arch:templateHasSection :ServiceBlueprintDocument-S1 ;
 .
 
 :IdentityDocument
@@ -93,6 +97,7 @@ story, content strategy, and brand architecture. Covers the Identity facet
 and its intersections with Organisation and Brand.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:IdentityMap ;
+    arch:templateHasSection :IdentityDocument-S1 ;
 .
 
 :ProductPortfolioDocument
@@ -102,6 +107,7 @@ and its intersections with Organisation and Brand.'''@en ;
 which capabilities produce them, which tasks they serve, and their brand associations.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:ProductMap ;
+    arch:templateHasSection :ProductPortfolioDocument-S1 ;
 .
 
 :OrganisationDesignDocument
@@ -111,4 +117,40 @@ which capabilities produce them, which tasks they serve, and their brand associa
 capabilities, processes, and alignment with enterprise purpose and brand.'''@en ;
     arch:templateHasFormat   "text/markdown" ;
     arch:templateRequiresViewpoint edgyvp:OrganisationMap ;
+    arch:templateHasSection :OrganisationDesignDocument-S1 ;
 .
+
+:EnterpriseDesignOverview-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Full Enterprise Map"@en ;
+    arch:sectionViewpoint edgyvp:FullEnterpriseMap ;
+    arch:sectionResultKey "fullEnterpriseMap" .
+
+:CapabilityMapDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Capability Map"@en ;
+    arch:sectionViewpoint edgyvp:CapabilityMap ;
+    arch:sectionResultKey "capabilityMap" .
+
+:CustomerJourneyDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Journey Map"@en ;
+    arch:sectionViewpoint edgyvp:JourneyMap ;
+    arch:sectionResultKey "journeyMap" .
+
+:ServiceBlueprintDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Experience Map"@en ;
+    arch:sectionViewpoint edgyvp:ExperienceMap ;
+    arch:sectionResultKey "experienceMap" .
+
+:IdentityDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Identity Map"@en ;
+    arch:sectionViewpoint edgyvp:IdentityMap ;
+    arch:sectionResultKey "identityMap" .
+
+:ProductPortfolioDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Product Map"@en ;
+    arch:sectionViewpoint edgyvp:ProductMap ;
+    arch:sectionResultKey "productMap" .
+
+:OrganisationDesignDocument-S1 a arch:TemplateSection ; arch:sectionOrder 1 ;
+    skos:prefLabel "Organisation Map"@en ;
+    arch:sectionViewpoint edgyvp:OrganisationMap ;
+    arch:sectionResultKey "organisationMap" .
